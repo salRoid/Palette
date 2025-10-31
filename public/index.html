@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pallatte • Try it yourself</title>
+  <link rel="stylesheet" href="/styles/style.css">
+</head>
+<body>
+  <main class="container">
+    <div class="header-row">
+      <h1>Try it yourself</h1>
+      <div class="mode-switch" aria-label="Mode switch">
+        <span class="mode-label">Server</span>
+        <label class="switch">
+          <input id="modeToggle" type="checkbox" />
+          <span class="slider"></span>
+        </label>
+        <span class="mode-label">Browser</span>
+      </div>
+    </div>
+
+    <section class="uploader">
+      <div id="dropzone" class="dropzone" tabindex="0" role="button" aria-label="Upload image">
+        <input id="fileInput" type="file" accept="image/*" hidden>
+        <img id="previewImg" class="dz-image hidden" alt="preview" />
+        <div class="drop-content">
+          <p class="hint">DRAG AN IMAGE HERE</p>
+          <p class="subhint">or click to choose a file</p>
+        </div>
+        <button id="chooseAnother" class="choose-btn hidden" type="button">Choose another</button>
+      </div>
+    </section>
+
+    <section id="results" class="results hidden">
+
+
+      <div class="dominant">
+        <h2 class="title-text">Preview</h2>
+        <div id="dominantBox" class="swatch">
+          <div class="overlay">
+            <div class="title_area">
+            <div id="titlePreview" class="title-preview">Title Text</div>
+            <div id="secondaryPreview" class="secondary-preview">Secondary Text</div>
+            </div>
+            <div id="swatchBadges" class="badge-row"></div>
+          </div>
+        </div>
+        <div id="dominantMeta" class="meta"></div>
+        <div id="textColors" class="text-colors"></div>
+      </div>
+
+            <div class="palette">
+        <h2 class="title-text">Palette</h2>
+        <div id="paletteGrid" class="circles-row"></div>
+      </div>
+    </section>
+
+    <section id="error" class="error hidden"></section>
+  </main>
+
+  <script src="/js/palette.js" defer></script>
+  <script src="/js/app.js" defer></script>
+</body>
+</html>
